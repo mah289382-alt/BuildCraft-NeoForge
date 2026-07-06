@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "gwg"
+  ],
+  "key": {
+    "g": "buildcraft:gear_stone",
+    "w": "minecraft:crafting_table"
+  },
+  "result": {
+    "id": "buildcraft:autoworkbench_item"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:autoworkbench_item"
+    }
+  ]
+}

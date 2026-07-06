@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " o ",
+    "oio",
+    " o "
+  ],
+  "key": {
+    "i": "buildcraft:gear_iron",
+    "o": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "buildcraft:gear_gold"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:gear_gold"
+    }
+  ]
+}

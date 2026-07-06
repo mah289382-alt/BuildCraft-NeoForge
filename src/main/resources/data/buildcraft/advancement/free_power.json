@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:engine"
+    },
+    "title": {
+      "translate": "advancements.buildcraftcore.freePowar.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftcore.freePowar.description"
+    }
+  },
+  "parent": "buildcraft:wrenched",
+  "criteria": {
+    "code_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

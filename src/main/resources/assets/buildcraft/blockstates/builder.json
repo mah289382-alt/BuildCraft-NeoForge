@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,snapshot_type=none": { "model": "buildcraft:block/builder" },
+    "facing=south,snapshot_type=none": { "model": "buildcraft:block/builder", "y": 180 },
+    "facing=west,snapshot_type=none":  { "model": "buildcraft:block/builder", "y": 270 },
+    "facing=east,snapshot_type=none":  { "model": "buildcraft:block/builder", "y": 90 },
+    "facing=north,snapshot_type=template":  { "model": "buildcraft:block/builder" },
+    "facing=south,snapshot_type=template":  { "model": "buildcraft:block/builder", "y": 180 },
+    "facing=west,snapshot_type=template":   { "model": "buildcraft:block/builder", "y": 270 },
+    "facing=east,snapshot_type=template":   { "model": "buildcraft:block/builder", "y": 90 },
+    "facing=north,snapshot_type=blueprint": { "model": "buildcraft:block/builder" },
+    "facing=south,snapshot_type=blueprint": { "model": "buildcraft:block/builder", "y": 180 },
+    "facing=west,snapshot_type=blueprint":  { "model": "buildcraft:block/builder", "y": 270 },
+    "facing=east,snapshot_type=blueprint":  { "model": "buildcraft:block/builder", "y": 90 }
+  }
+}

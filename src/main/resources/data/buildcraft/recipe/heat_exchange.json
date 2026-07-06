@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "igi",
+    "###",
+    "igi"
+  ],
+  "key": {
+    "i": "#c:ingots/iron",
+    "g": "buildcraft:gear_iron",
+    "#": "#c:glass_blocks/colorless"
+  },
+  "result": {
+    "id": "buildcraft:heat_exchange"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:heat_exchange"
+    }
+  ]
+}

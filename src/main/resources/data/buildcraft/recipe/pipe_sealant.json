@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      "minecraft:green_dye",
+      "minecraft:slime_ball"
+    ]
+  ],
+  "result": {
+    "id": "buildcraft:waterproof"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:waterproof"
+    }
+  ]
+}

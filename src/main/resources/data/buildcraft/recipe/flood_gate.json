@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "igi",
+    "btb",
+    "ibi"
+  ],
+  "key": {
+    "b": "minecraft:iron_bars",
+    "t": "buildcraft:tank",
+    "g": "buildcraft:gear_iron",
+    "i": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "buildcraft:flood_gate"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:flood_gate"
+    },
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:tank"
+    }
+  ]
+}

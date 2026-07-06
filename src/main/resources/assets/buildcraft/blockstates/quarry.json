@@ -1,0 +1,515 @@
+{
+  "variants": {
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=true,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=true,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=north": { "model": "buildcraft:block/quarry" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=south": { "model": "buildcraft:block/quarry", "y": 180 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=west": { "model": "buildcraft:block/quarry", "y": 270 }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_up=false,connected_west=false,facing=east": { "model": "buildcraft:block/quarry", "y": 90 }
+  }
+}

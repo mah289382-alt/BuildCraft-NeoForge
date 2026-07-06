@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "www",
+    " g ",
+    "GpG"
+  ],
+  "key": {
+    "w": "#c:cobblestones/normal",
+    "g": "#c:glass_blocks/colorless",
+    "G": "buildcraft:gear_stone",
+    "p": "minecraft:piston"
+  },
+  "result": {
+    "id": "buildcraft:engine",
+    "components": {
+      "minecraft:custom_data": {
+        "variant": 1
+      }
+    }
+  }
+}

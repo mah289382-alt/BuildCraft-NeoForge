@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:gear_wood"
+    },
+    "title": {
+      "translate": "advancements.buildcraftcore.root.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftcore.root.description"
+    },
+    "background": "minecraft:gui/advancements/backgrounds/adventure",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "has_stick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:stick"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

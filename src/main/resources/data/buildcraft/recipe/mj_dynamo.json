@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "wgw",
+    " p ",
+    "GwG"
+  ],
+  "key": {
+    "w": "minecraft:redstone",
+    "g": "#c:glass_blocks/colorless",
+    "G": "buildcraft:gear_iron",
+    "p": "minecraft:piston"
+  },
+  "result": {
+    "id": "buildcraft:mj_dynamo"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:mj_dynamo"
+    }
+  ]
+}

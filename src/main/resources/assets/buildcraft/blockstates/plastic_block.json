@@ -1,0 +1,35 @@
+{
+  "variants": {
+    "color=white": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=orange": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=magenta": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=light_blue": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=yellow": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=lime": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=pink": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=gray": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=light_gray": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=cyan": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=purple": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=blue": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=brown": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=green": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=red": { "model": "buildcraft:block/plastic_block" }
+    ,
+    "color=black": { "model": "buildcraft:block/plastic_block" }
+  }
+}

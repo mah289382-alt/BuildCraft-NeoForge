@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:list"
+    },
+    "title": {
+      "translate": "advancements.buildcraftcore.list.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftcore.list.description"
+    }
+  },
+  "parent": "buildcraft:guide",
+  "criteria": {
+    "code_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

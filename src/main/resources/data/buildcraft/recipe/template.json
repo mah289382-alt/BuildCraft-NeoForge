@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ppp",
+    "pbp",
+    "ppp"
+  ],
+  "key": {
+    "p": "minecraft:paper",
+    "b": "#c:dyes/black"
+  },
+  "result": {
+    "id": "buildcraft:snapshot"
+  },
+  "group": "random_things",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:snapshot"
+    }
+  ]
+}

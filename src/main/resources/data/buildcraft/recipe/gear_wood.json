@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " o ",
+    "o o",
+    " o "
+  ],
+  "key": {
+    "o": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "buildcraft:gear_wood"
+  },
+  "group": "buildcraft",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:gear_wood"
+    }
+  ]
+}

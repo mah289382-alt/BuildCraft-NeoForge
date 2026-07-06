@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "g",
+    "t"
+  ],
+  "key": {
+    "t": "minecraft:redstone_torch",
+    "g": "minecraft:green_dye"
+  },
+  "result": {
+    "id": "buildcraft:marker_path"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:marker_path"
+    }
+  ]
+}

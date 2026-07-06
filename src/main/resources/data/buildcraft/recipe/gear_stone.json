@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " o ",
+    "oio",
+    " o "
+  ],
+  "key": {
+    "i": "buildcraft:gear_wood",
+    "o": "#c:cobblestones/normal"
+  },
+  "result": {
+    "id": "buildcraft:gear_stone"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:gear_stone"
+    }
+  ]
+}

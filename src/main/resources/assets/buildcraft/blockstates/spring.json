@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "type=water": { "model": "buildcraft:block/spring" },
+    "type=oil": { "model": "buildcraft:block/spring" }
+  }
+}

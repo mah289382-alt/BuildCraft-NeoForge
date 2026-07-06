@@ -1,0 +1,325 @@
+# neoforge.mods.toml format docs: https://github.com/toml-lang/toml
+#
+# This project bundles BuildCraft's original multi-module structure (each sub-mod historically shipped as its
+# own jar in 1.12) into a single sourceSet/jar. Every @Mod-annotated entrypoint class still declares its own
+# distinct mod id though (confirmed by grepping for every @Mod(...) annotation in src/main/java), so each one
+# needs its own [[mods]] block here - a single block (as the stock MDK template generates) only covers one mod
+# id and leaves FML unable to resolve the others, which is exactly what crashed at boot
+# ("mod entrypoint class ... for mod with id buildcraftsilicon, which does not exist").
+
+license="${mod_license}"
+
+# ---------------------------------------------------------------------------
+# buildcraftlib - foundational module, no buildcraft.* dependencies of its own
+# (buildcraft.lib.BCLib)
+# ---------------------------------------------------------------------------
+[[mods]]
+modId="buildcraftlib"
+version="${mod_version}"
+displayName="BuildCraft Lib"
+authors="Claude"
+description='''
+BuildCraft ported to NeoForge - shared library module (blocks/items/registries/networking/expressions used by
+every other BuildCraft module).
+'''
+
+[[dependencies.buildcraftlib]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftlib]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# ---------------------------------------------------------------------------
+# buildcraftcore - depends on buildcraftlib
+# (buildcraft.core.BCCore)
+# ---------------------------------------------------------------------------
+[[mods]]
+modId="buildcraftcore"
+version="${mod_version}"
+displayName="BuildCraft Core"
+authors="Claude"
+description='''
+BuildCraft ported to NeoForge - core module (markers, paths, volumes, base machine framework).
+'''
+
+[[dependencies.buildcraftcore]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftcore]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftcore]]
+    modId="buildcraftlib"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+# ---------------------------------------------------------------------------
+# buildcraftbuilders - depends on buildcraftlib, buildcraftcore
+# (buildcraft.builders.BCBuilders)
+# ---------------------------------------------------------------------------
+[[mods]]
+modId="buildcraftbuilders"
+version="${mod_version}"
+displayName="BuildCraft Builders"
+authors="Claude"
+description='''
+BuildCraft ported to NeoForge - builders module (Builder, Filler, Quarry, Architect Table, blueprints/snapshots).
+'''
+
+[[dependencies.buildcraftbuilders]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftbuilders]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftbuilders]]
+    modId="buildcraftlib"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.buildcraftbuilders]]
+    modId="buildcraftcore"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+# ---------------------------------------------------------------------------
+# buildcraftenergy - depends on buildcraftcore (and buildcraftlib transitively)
+# (buildcraft.energy.BCEnergy)
+# ---------------------------------------------------------------------------
+[[mods]]
+modId="buildcraftenergy"
+version="${mod_version}"
+displayName="BuildCraft Energy"
+authors="Claude"
+description='''
+BuildCraft ported to NeoForge - energy module (Engines, Dynamo, MJ-to-RF conversion).
+'''
+
+[[dependencies.buildcraftenergy]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftenergy]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftenergy]]
+    modId="buildcraftlib"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.buildcraftenergy]]
+    modId="buildcraftcore"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+# ---------------------------------------------------------------------------
+# buildcraftfactory - depends on buildcraftlib, buildcraftcore
+# (buildcraft.factory.BCFactory)
+# ---------------------------------------------------------------------------
+[[mods]]
+modId="buildcraftfactory"
+version="${mod_version}"
+displayName="BuildCraft Factory"
+authors="Claude"
+description='''
+BuildCraft ported to NeoForge - factory module (Miner, Pump, Refinery, Tank, Auto Workbench).
+'''
+
+[[dependencies.buildcraftfactory]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftfactory]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftfactory]]
+    modId="buildcraftlib"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.buildcraftfactory]]
+    modId="buildcraftcore"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+# ---------------------------------------------------------------------------
+# buildcraftrobotics - depends on buildcraftcore (and buildcraftlib transitively)
+# (buildcraft.robotics.BCRobotics)
+# ---------------------------------------------------------------------------
+[[mods]]
+modId="buildcraftrobotics"
+version="${mod_version}"
+displayName="BuildCraft Robotics"
+authors="Claude"
+description='''
+BuildCraft ported to NeoForge - robotics module (Zone Planner; Robots are not yet ported).
+'''
+
+[[dependencies.buildcraftrobotics]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftrobotics]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftrobotics]]
+    modId="buildcraftlib"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.buildcraftrobotics]]
+    modId="buildcraftcore"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+# ---------------------------------------------------------------------------
+# buildcraftsilicon - depends on buildcraftlib, buildcraftcore
+# (buildcraft.silicon.BCSilicon)
+# ---------------------------------------------------------------------------
+[[mods]]
+modId="buildcraftsilicon"
+version="${mod_version}"
+displayName="BuildCraft Silicon"
+authors="Claude"
+description='''
+BuildCraft ported to NeoForge - silicon module (Gates, Assembly/Integration Table, Laser, facades).
+'''
+
+[[dependencies.buildcraftsilicon]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftsilicon]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcraftsilicon]]
+    modId="buildcraftlib"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.buildcraftsilicon]]
+    modId="buildcraftcore"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+# ---------------------------------------------------------------------------
+# buildcrafttransport - depends on buildcraftlib, buildcraftcore, buildcraftsilicon (facade/gate integration)
+# (buildcraft.transport.BCTransport)
+# ---------------------------------------------------------------------------
+[[mods]]
+modId="buildcrafttransport"
+version="${mod_version}"
+displayName="BuildCraft Transport"
+authors="Claude"
+description='''
+BuildCraft ported to NeoForge - transport module (Pipes, Wires, Plugs, Facades, Gates integration).
+'''
+
+[[dependencies.buildcrafttransport]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcrafttransport]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.buildcrafttransport]]
+    modId="buildcraftlib"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.buildcrafttransport]]
+    modId="buildcraftcore"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.buildcrafttransport]]
+    modId="buildcraftsilicon"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"

@@ -1,0 +1,50 @@
+package buildcraft.api.schematics;
+
+import java.util.Collections;
+import java.util.List;
+
+import javax.annotation.Nonnull;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Rotation;
+import net.minecraft.world.phys.Vec3;
+
+import net.neoforged.neoforge.fluids.FluidStack;
+
+import buildcraft.api.core.InvalidInputDataException;
+
+/** <b>Porting note:</b> {@code Entity} → {@code net.minecraft.world.entity.Entity}, {@code ItemStack} →
+ * {@code net.minecraft.world.item.ItemStack}, {@code CompoundTag} → {@code CompoundTag}, {@code Rotation} →
+ * {@code net.minecraft.world.level.block.Rotation}, {@code BlockPos} → {@code net.minecraft.core.BlockPos},
+ * {@code Vec3} → {@code Vec3}, {@code Level} → {@code Level}, {@code FluidStack} →
+ * {@code net.neoforged.neoforge.fluids.FluidStack}. */
+public interface ISchematicEntity {
+    void init(SchematicEntityContext context);
+
+    Vec3 getPos();
+
+    @Nonnull
+    default List<ItemStack> computeRequiredItems() {
+        return Collections.emptyList();
+    }
+
+    @Nonnull
+    default List<FluidStack> computeRequiredFluids() {
+        return Collections.emptyList();
+    }
+
+    ISchematicEntity getRotated(Rotation rotation);
+
+    Entity build(Level world, BlockPos basePos);
+
+    Entity buildWithoutChecks(Level world, BlockPos basePos);
+
+    CompoundTag serializeNBT();
+
+    /** @throws InvalidInputDataException If the input data wasn't correct or didn't make sense. */
+    void deserializeNBT(CompoundTag nbt) throws InvalidInputDataException;
+}

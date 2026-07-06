@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "g",
+    "b"
+  ],
+  "key": {
+    "g": "buildcraft:gel",
+    "b": "minecraft:bucket"
+  },
+  "result": {
+    "id": "minecraft:water_bucket"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:gel"
+    }
+  ]
+}

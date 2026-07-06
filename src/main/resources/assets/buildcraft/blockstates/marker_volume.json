@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "active=true,facing=down": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=true,facing=up": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=true,facing=north": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=true,facing=south": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=true,facing=west": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=true,facing=east": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=false,facing=down": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=false,facing=up": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=false,facing=north": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=false,facing=south": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=false,facing=west": { "model": "buildcraft:block/marker_volume" }
+    ,
+    "active=false,facing=east": { "model": "buildcraft:block/marker_volume" }
+  }
+}

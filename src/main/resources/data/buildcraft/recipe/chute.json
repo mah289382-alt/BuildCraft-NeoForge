@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ici",
+    "igi",
+    " i "
+  ],
+  "key": {
+    "c": "minecraft:chest",
+    "g": "buildcraft:gear_stone",
+    "i": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "buildcraft:chute"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:chute"
+    }
+  ]
+}

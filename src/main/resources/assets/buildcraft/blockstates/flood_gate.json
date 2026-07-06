@@ -1,0 +1,67 @@
+{
+  "variants": {
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=true,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=true,connected_south=false,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=true,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=true,connected_north=false,connected_south=false,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=true,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=true,connected_south=false,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=true,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=true,connected_east=false,connected_north=false,connected_south=false,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=true,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=true,connected_south=false,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=true,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=true,connected_north=false,connected_south=false,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=true,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=true,connected_south=false,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=true,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_west=true": { "model": "buildcraft:block/flood_gate" }
+    ,
+    "connected_down=false,connected_east=false,connected_north=false,connected_south=false,connected_west=false": { "model": "buildcraft:block/flood_gate" }
+  }
+}

@@ -1,0 +1,12 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "particle": "buildcraftsilicon:blocks/table/integration/side",
+        "down":     "buildcraftsilicon:blocks/table/integration/bottom",
+        "up":       "buildcraftsilicon:blocks/table/integration/top",
+        "north":    "buildcraftsilicon:blocks/table/integration/side",
+        "south":    "buildcraftsilicon:blocks/table/integration/side",
+        "west":     "buildcraftsilicon:blocks/table/integration/side",
+        "east":     "buildcraftsilicon:blocks/table/integration/side"
+    }
+}

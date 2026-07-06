@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "wdw",
+    "wcw",
+    "wpw"
+  ],
+  "key": {
+    "p": "minecraft:piston",
+    "c": "minecraft:chest",
+    "d": "buildcraft:pipe_diamond_item",
+    "w": "#minecraft:planks"
+  },
+  "result": {
+    "id": "buildcraft:filtered_buffer"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:quarry"
+    }
+  ]
+}

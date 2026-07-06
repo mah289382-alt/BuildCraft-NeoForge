@@ -1,0 +1,9 @@
+{
+  "sources": [
+    { "type": "directory", "source": "blocks",   "prefix": "blocks/" },
+    { "type": "directory", "source": "items",    "prefix": "items/" },
+    { "type": "directory", "source": "addons",   "prefix": "addons/" },
+    { "type": "directory", "source": "filler",   "prefix": "filler/" },
+    { "type": "directory", "source": "filling",  "prefix": "filling/" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "type=wood": { "model": "buildcraft:block/engine" },
+    "type=stone": { "model": "buildcraft:block/engine" },
+    "type=iron": { "model": "buildcraft:block/engine" },
+    "type=creative": { "model": "buildcraft:block/engine" },
+    "type=rf": { "model": "buildcraft:block/engine" }
+  }
+}

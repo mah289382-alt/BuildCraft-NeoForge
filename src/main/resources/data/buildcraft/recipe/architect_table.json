@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bmb",
+    "ycy",
+    "dsd"
+  ],
+  "key": {
+    "b": "#c:dyes/black",
+    "m": "buildcraft:marker_volume",
+    "y": "#c:dyes/yellow",
+    "c": "minecraft:crafting_table",
+    "d": "buildcraft:gear_diamond",
+    "s": "buildcraft:snapshot"
+  },
+  "result": {
+    "id": "buildcraft:architect"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:architect"
+    },
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:snapshot"
+    },
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:marker_volume"
+    }
+  ]
+}

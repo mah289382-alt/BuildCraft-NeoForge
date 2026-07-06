@@ -1,0 +1,11 @@
+{
+  "multipart": [
+    { "apply": { "model": "buildcraft:block/frame_base" } },
+    { "when": { "connected_up": "true" },    "apply": { "model": "buildcraft:block/frame_connection", "x": 270, "y": 0 } },
+    { "when": { "connected_down": "true" },  "apply": { "model": "buildcraft:block/frame_connection", "x": 90, "y": 0 } },
+    { "when": { "connected_east": "true" },  "apply": { "model": "buildcraft:block/frame_connection", "x": 0, "y": 90 } },
+    { "when": { "connected_west": "true" },  "apply": { "model": "buildcraft:block/frame_connection", "x": 180, "y": 90 } },
+    { "when": { "connected_north": "true" }, "apply": { "model": "buildcraft:block/frame_connection", "x": 0, "y": 0 } },
+    { "when": { "connected_south": "true" }, "apply": { "model": "buildcraft:block/frame_connection", "x": 180, "y": 0 } }
+  ]
+}

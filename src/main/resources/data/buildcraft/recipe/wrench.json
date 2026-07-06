@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    " G ",
+    " I "
+  ],
+  "key": {
+    "G": "buildcraft:gear_stone",
+    "I": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "buildcraft:wrench"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:wrench"
+    }
+  ]
+}

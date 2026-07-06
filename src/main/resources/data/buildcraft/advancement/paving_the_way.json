@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:marker_path"
+    },
+    "title": {
+      "translate": "advancements.buildcraftbuilders.paving_the_way.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftbuilders.paving_the_way.description"
+    }
+  },
+  "parent": "buildcraft:architect",
+  "criteria": {
+    "code_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " o ",
+    "oio",
+    " o "
+  ],
+  "key": {
+    "i": "buildcraft:gear_gold",
+    "o": "minecraft:diamond"
+  },
+  "result": {
+    "id": "buildcraft:gear_diamond"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:gear_diamond"
+    }
+  ]
+}

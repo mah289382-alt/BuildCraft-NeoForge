@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "iri",
+    "igi",
+    "ipi"
+  ],
+  "key": {
+    "p": "minecraft:iron_pickaxe",
+    "r": "#c:dusts/redstone",
+    "g": "buildcraft:gear_iron",
+    "i": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "buildcraft:mining_well"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:mining_well"
+    }
+  ]
+}

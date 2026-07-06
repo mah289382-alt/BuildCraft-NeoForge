@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "buildcraft:block/library" },
+    "facing=south": { "model": "buildcraft:block/library", "y": 180 },
+    "facing=west":  { "model": "buildcraft:block/library", "y": 270 },
+    "facing=east":  { "model": "buildcraft:block/library", "y": 90 }
+  }
+}

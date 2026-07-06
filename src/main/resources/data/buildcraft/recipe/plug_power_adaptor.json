@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sis",
+    "sgs",
+    "srs"
+  ],
+  "key": {
+    "s": "buildcraft:pipe_structure",
+    "g": "buildcraft:gear_stone",
+    "r": "minecraft:redstone",
+    "i": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "buildcraft:plug_power_adaptor",
+    "count": 4
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:plug_power_adaptor"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OtO",
+    "OcO",
+    "OrO"
+  ],
+  "key": {
+    "r": "buildcraft:redstone_chipset",
+    "c": "#c:chests/wooden",
+    "t": "minecraft:crafting_table",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "buildcraft:advanced_crafting_table"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:advanced_crafting_table"
+    }
+  ]
+}

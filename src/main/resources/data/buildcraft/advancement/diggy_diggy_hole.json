@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:quarry"
+    },
+    "title": {
+      "translate": "advancements.buildcraftbuilders.diggy.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftbuilders.diggy.description"
+    },
+    "frame": "goal"
+  },
+  "parent": "buildcraft:shaping_the_world",
+  "criteria": {
+    "code_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

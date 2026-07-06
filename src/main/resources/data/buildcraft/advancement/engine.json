@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:engine"
+    },
+    "title": {
+      "translate": "advancements.buildcraftcore.engine.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftcore.engine.description"
+    }
+  },
+  "parent": "buildcraft:guide",
+  "criteria": {
+    "redstone_engine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "buildcraft:engine"
+            ]
+          }
+        ]
+      }
+    },
+    "strirling_engine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "buildcraft:engine"
+            ]
+          }
+        ]
+      }
+    },
+    "combustion_engine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "buildcraft:engine"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "redstone_engine",
+      "strirling_engine",
+      "combustion_engine"
+    ]
+  ]
+}

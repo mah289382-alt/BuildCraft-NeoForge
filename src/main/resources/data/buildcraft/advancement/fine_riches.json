@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:glob_of_oil"
+    },
+    "title": {
+      "translate": "advancements.buildcraftenergy.fine_riches.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftenergy.fine_riches.description"
+    },
+    "frame": "goal"
+  },
+  "parent": "buildcraft:root",
+  "criteria": {
+    "oil_desert_biome": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "biome": "buildcraftenergy:oil_desert"
+      }
+    },
+    "oil_ocean_biome": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "biome": "buildcraftenergy:oil_ocean"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "oil_desert_biome",
+      "oil_ocean_biome"
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "s"
+  ],
+  "key": {
+    "s": "buildcraft:pipe_structure"
+  },
+  "result": {
+    "id": "buildcraft:plug_blocker",
+    "count": 4
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:pipe_structure"
+    }
+  ]
+}

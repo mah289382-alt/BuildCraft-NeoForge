@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:glob_of_oil"
+    },
+    "title": {
+      "translate": "advancements.buildcraftenergy.sticky_dipping.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftenergy.sticky_dipping.description"
+    },
+    "hidden": true
+  },
+  "parent": "buildcraft:fine_riches",
+  "criteria": {
+    "oil": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "buildcraft:oil_heat_0"
+      }
+    }
+  }
+}

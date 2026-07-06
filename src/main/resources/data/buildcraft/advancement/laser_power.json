@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:laser"
+    },
+    "title": {
+      "translate": "advancements.buildcraftsilicon.laser_power.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftsilicon.laser_power.description"
+    }
+  },
+  "parent": "buildcraft:root",
+  "criteria": {
+    "get_laser": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "buildcraft:laser"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OdO",
+    "OrO",
+    "OgO"
+  ],
+  "key": {
+    "r": "#c:dusts/redstone",
+    "d": "#c:gems/diamond",
+    "g": "buildcraft:gear_diamond",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "buildcraft:assembly_table"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:assembly_table"
+    }
+  ]
+}

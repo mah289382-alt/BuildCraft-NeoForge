@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "rtr",
+    "tgt"
+  ],
+  "key": {
+    "r": "minecraft:redstone_torch",
+    "t": "buildcraft:tank",
+    "g": "buildcraft:gear_diamond"
+  },
+  "result": {
+    "id": "buildcraft:distiller"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:distiller"
+    }
+  ]
+}

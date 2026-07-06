@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "decoration_type=destroy": { "model": "buildcraft:block/decorated_destroy" },
+    "decoration_type=blueprint": { "model": "buildcraft:block/decorated_blueprint" },
+    "decoration_type=template": { "model": "buildcraft:block/decorated_template" },
+    "decoration_type=paper": { "model": "buildcraft:block/decorated_paper" },
+    "decoration_type=leather": { "model": "buildcraft:block/decorated_leather" },
+    "decoration_type=laser_back": { "model": "buildcraft:block/decorated_laser_back" }
+  }
+}

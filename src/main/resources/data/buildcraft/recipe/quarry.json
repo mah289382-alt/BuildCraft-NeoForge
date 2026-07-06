@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "iri",
+    "gig",
+    "dpd"
+  ],
+  "key": {
+    "p": "minecraft:diamond_pickaxe",
+    "i": "buildcraft:gear_iron",
+    "g": "buildcraft:gear_gold",
+    "d": "buildcraft:gear_diamond",
+    "r": "#c:dusts/redstone"
+  },
+  "result": {
+    "id": "buildcraft:quarry"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:quarry"
+    }
+  ]
+}

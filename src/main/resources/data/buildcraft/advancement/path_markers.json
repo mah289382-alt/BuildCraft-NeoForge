@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:marker_path"
+    },
+    "title": {
+      "translate": "advancements.buildcraftcore.path_markers.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftcore.path_markers.description"
+    }
+  },
+  "parent": "buildcraft:markers",
+  "criteria": {
+    "code_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

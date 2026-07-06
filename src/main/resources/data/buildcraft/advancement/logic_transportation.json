@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:wire"
+    },
+    "title": {
+      "translate": "advancements.buildcrafttransport.logic_transportation.title"
+    },
+    "description": {
+      "translate": "advancements.buildcrafttransport.logic_transportation.description"
+    }
+  },
+  "parent": "buildcraft:pipe_dream",
+  "criteria": {
+    "code_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

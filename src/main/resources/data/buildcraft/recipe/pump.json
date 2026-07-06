@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "iri",
+    "igi",
+    "tbt"
+  ],
+  "key": {
+    "r": "#c:dusts/redstone",
+    "b": "minecraft:bucket",
+    "t": "buildcraft:tank",
+    "g": "buildcraft:gear_iron",
+    "i": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "buildcraft:pump"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:pump"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildcraft:pump"
+    },
+    "title": {
+      "translate": "advancements.buildcraftfactory.oil_platform.title"
+    },
+    "description": {
+      "translate": "advancements.buildcraftfactory.oil_platform.description"
+    }
+  },
+  "parent": "buildcraft:draining_the_world",
+  "criteria": {
+    "code_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

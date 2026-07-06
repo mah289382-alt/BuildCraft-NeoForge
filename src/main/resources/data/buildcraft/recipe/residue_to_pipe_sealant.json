@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "buildcraft:oil_residue_heat_0_bucket"
+  ],
+  "result": {
+    "id": "buildcraft:waterproof",
+    "count": 8
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:waterproof"
+    }
+  ]
+}

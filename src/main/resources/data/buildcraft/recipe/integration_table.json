@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OiO",
+    "OrO",
+    "OgO"
+  ],
+  "key": {
+    "r": "buildcraft:redstone_chipset",
+    "g": "buildcraft:gear_diamond",
+    "i": "#c:ingots/gold",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "buildcraft:integration_table"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:integration_table"
+    }
+  ]
+}

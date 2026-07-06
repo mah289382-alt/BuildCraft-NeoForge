@@ -1,0 +1,424 @@
+{
+  "sources": [
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_heat_1_still",
+      "colour_light": 5263440,
+      "colour_dark": 328965
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_heat_1_flow",
+      "colour_light": 5263440,
+      "colour_dark": 328965
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_heat_2_still",
+      "colour_light": 5263440,
+      "colour_dark": 328965
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_heat_2_flow",
+      "colour_light": 5263440,
+      "colour_dark": 328965
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_residue_heat_0_still",
+      "colour_light": 1052432,
+      "colour_dark": 4329538
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_residue_heat_0_flow",
+      "colour_light": 1052432,
+      "colour_dark": 4329538
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_residue_heat_1_still",
+      "colour_light": 1052432,
+      "colour_dark": 4329538
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_residue_heat_1_flow",
+      "colour_light": 1052432,
+      "colour_dark": 4329538
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_residue_heat_2_still",
+      "colour_light": 1052432,
+      "colour_dark": 4329538
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_residue_heat_2_flow",
+      "colour_light": 1052432,
+      "colour_dark": 4329538
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_heavy_heat_0_still",
+      "colour_light": 10522399,
+      "colour_dark": 4338976
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_heavy_heat_0_flow",
+      "colour_light": 10522399,
+      "colour_dark": 4338976
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_heavy_heat_1_still",
+      "colour_light": 10522399,
+      "colour_dark": 4338976
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_heavy_heat_1_flow",
+      "colour_light": 10522399,
+      "colour_dark": 4338976
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_heavy_heat_2_still",
+      "colour_light": 10522399,
+      "colour_dark": 4338976
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_heavy_heat_2_flow",
+      "colour_light": 10522399,
+      "colour_dark": 4338976
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_dense_heat_0_still",
+      "colour_light": 8875639,
+      "colour_dark": 4334628
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_dense_heat_0_flow",
+      "colour_light": 8875639,
+      "colour_dark": 4334628
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_dense_heat_1_still",
+      "colour_light": 8875639,
+      "colour_dark": 4334628
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_dense_heat_1_flow",
+      "colour_light": 8875639,
+      "colour_dark": 4334628
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_dense_heat_2_still",
+      "colour_light": 8875639,
+      "colour_dark": 4334628
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_dense_heat_2_flow",
+      "colour_light": 8875639,
+      "colour_dark": 4334628
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_distilled_heat_0_still",
+      "colour_light": 14987128,
+      "colour_dark": 11828992
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_distilled_heat_0_flow",
+      "colour_light": 14987128,
+      "colour_dark": 11828992
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_distilled_heat_1_still",
+      "colour_light": 14987128,
+      "colour_dark": 11828992
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_distilled_heat_1_flow",
+      "colour_light": 14987128,
+      "colour_dark": 11828992
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_still",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_distilled_heat_2_still",
+      "colour_light": 14987128,
+      "colour_dark": 11828992
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/oil_distilled_heat_2_flow",
+      "colour_light": 14987128,
+      "colour_dark": 11828992
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_dense_heat_0_still",
+      "colour_light": 16756543,
+      "colour_dark": 14712576
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_dense_heat_0_flow",
+      "colour_light": 16756543,
+      "colour_dark": 14712576
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_dense_heat_1_still",
+      "colour_light": 16756543,
+      "colour_dark": 14712576
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_dense_heat_1_flow",
+      "colour_light": 16756543,
+      "colour_dark": 14712576
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_dense_heat_2_still",
+      "colour_light": 16756543,
+      "colour_dark": 14712576
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_dense_heat_2_flow",
+      "colour_light": 16756543,
+      "colour_dark": 14712576
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_heavy_heat_0_still",
+      "colour_light": 15902464,
+      "colour_dark": 12879616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_heavy_heat_0_flow",
+      "colour_light": 15902464,
+      "colour_dark": 12879616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_heavy_heat_1_still",
+      "colour_light": 15902464,
+      "colour_dark": 12879616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_heavy_heat_1_flow",
+      "colour_light": 15902464,
+      "colour_dark": 12879616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_heavy_heat_2_still",
+      "colour_light": 15902464,
+      "colour_dark": 12879616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_heavy_heat_2_flow",
+      "colour_light": 15902464,
+      "colour_dark": 12879616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_light_heat_0_still",
+      "colour_light": 16777008,
+      "colour_dark": 14995200
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_light_heat_0_flow",
+      "colour_light": 16777008,
+      "colour_dark": 14995200
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_light_heat_1_still",
+      "colour_light": 16777008,
+      "colour_dark": 14995200
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_light_heat_1_flow",
+      "colour_light": 16777008,
+      "colour_dark": 14995200
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_light_heat_2_still",
+      "colour_light": 16777008,
+      "colour_dark": 14995200
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_light_heat_2_flow",
+      "colour_light": 16777008,
+      "colour_dark": 14995200
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_light_heat_0_still",
+      "colour_light": 16176896,
+      "colour_dark": 12891904
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_light_heat_0_flow",
+      "colour_light": 16176896,
+      "colour_dark": 12891904
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_light_heat_1_still",
+      "colour_light": 16176896,
+      "colour_dark": 12891904
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_light_heat_1_flow",
+      "colour_light": 16176896,
+      "colour_dark": 12891904
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_light_heat_2_still",
+      "colour_light": 16176896,
+      "colour_dark": 12891904
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_mixed_light_heat_2_flow",
+      "colour_light": 16176896,
+      "colour_dark": 12891904
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_gaseous_heat_0_still",
+      "colour_light": 16447024,
+      "colour_dark": 14735616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_0_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_gaseous_heat_0_flow",
+      "colour_light": 16447024,
+      "colour_dark": 14735616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_gaseous_heat_1_still",
+      "colour_light": 16447024,
+      "colour_dark": 14735616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_1_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_gaseous_heat_1_flow",
+      "colour_light": 16447024,
+      "colour_dark": 14735616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_still",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_gaseous_heat_2_still",
+      "colour_light": 16447024,
+      "colour_dark": 14735616
+    },
+    {
+      "type": "buildcraft:fluid_recolour",
+      "source": "buildcraftenergy:blocks/fluids/heat_2_flow",
+      "sprite": "buildcraftenergy:blocks/fluids/fuel_gaseous_heat_2_flow",
+      "colour_light": 16447024,
+      "colour_dark": 14735616
+    },
+    { "type": "minecraft:directory", "source": "blocks",   "prefix": "blocks/" },
+    { "type": "minecraft:directory", "source": "pipes", "prefix": "pipes/" },
+    { "type": "minecraft:directory", "source": "triggers", "prefix": "triggers/" },
+    { "type": "minecraft:directory", "source": "wires", "prefix": "wires/" },
+    { "type": "minecraft:directory", "source": "gates", "prefix": "gates/" },
+    { "type": "minecraft:directory", "source": "plugs", "prefix": "plugs/" },
+    { "type": "minecraft:directory", "source": "lasers", "prefix": "lasers/" },
+    { "type": "minecraft:directory", "source": "lasers_old", "prefix": "lasers_old/" },
+    { "type": "minecraft:directory", "source": "entities", "prefix": "entities/" },
+    { "type": "minecraft:directory", "source": "station", "prefix": "station/" },
+    { "type": "minecraft:directory", "source": "addons", "prefix": "addons/" },
+    { "type": "minecraft:directory", "source": "filler", "prefix": "filler/" },
+    { "type": "minecraft:directory", "source": "filling", "prefix": "filling/" },
+    { "type": "minecraft:directory", "source": "icons", "prefix": "icons/" }
+  ]
+}

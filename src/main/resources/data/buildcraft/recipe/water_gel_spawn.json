@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " s ",
+    "srs",
+    " s "
+  ],
+  "key": {
+    "s": "minecraft:sand",
+    "r": "buildcraft:oil_residue_heat_0_bucket"
+  },
+  "result": {
+    "id": "buildcraft:water_gel_spawn"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:water_gel_spawn"
+    }
+  ]
+}

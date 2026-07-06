@@ -1,0 +1,8 @@
+{
+  "sources": [
+    { "type": "directory", "source": "blocks",   "prefix": "blocks/" },
+    { "type": "directory", "source": "items",    "prefix": "items/" },
+    { "type": "directory", "source": "station",  "prefix": "station/" },
+    { "type": "directory", "source": "triggers", "prefix": "triggers/" }
+  ]
+}

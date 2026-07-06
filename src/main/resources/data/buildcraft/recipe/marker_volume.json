@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "l",
+    "t"
+  ],
+  "key": {
+    "t": "minecraft:redstone_torch",
+    "l": "minecraft:lapis_lazuli"
+  },
+  "result": {
+    "id": "buildcraft:marker_volume"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "buildcraft:marker_volume"
+    }
+  ]
+}
